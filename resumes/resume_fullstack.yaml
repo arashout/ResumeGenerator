@@ -1,0 +1,238 @@
+settings:
+  includeSkills: false
+  includeProjects: false
+  includeContributions: false
+basics:
+  name: Arash (Ash) Outadi
+  label: Senior Software Engineer
+  email: arash.out@gmail.com
+  phone: null
+  website: "https://arashout.site"
+  location:
+    address: null
+    postalCode: null
+    city: null
+    countryCode: CA
+    region: British Columbia
+    regionCode: BC
+  htmlTitle: Senior Software Engineer
+profiles:
+  - website: Gmail
+    username: arash.out@gmail.com
+    url: "mailto:arash.out@gmail.com"
+    html: >-
+      <a href='mailto:arash.out@gmail.com' title='Email me'> <span
+      class='fa-stack fa-lg'> <i class='fa fa-circle fa-stack-2x'></i> <i
+      class='fa fa-envelope fa-stack-1x fa-inverse'></i> </span> </a>
+  - website: GitHub
+    username: arashout
+    url: "https://github.com/arashout"
+    html: >-
+      <a href='https://github.com/arashout' title='GitHub'> <span
+      class='fa-stack fa-lg'> <i class='fa fa-circle fa-stack-2x'></i> <i
+      class='fa fa-github fa-stack-1x fa-inverse'></i> </span> </a>
+  - website: LinkedIn
+    username: arashout
+    url: "https://www.linkedin.com/in/arashout/"
+    html: >-
+      <a href='https://www.linkedin.com/in/arashout/' title='LinkedIn'> <span
+      class="fa-stack fa-lg"> <i class="fa fa-circle fa-stack-2x"></i> <i
+      class="fa fa-linkedin fa-stack-1x fa-inverse"></i> </span> </a>
+  - website: Resume
+    username: Arash
+    url: "/pdf/ash_outadi_resume.pdf"
+    html: >-
+      <a
+      href="/pdf/ash_outadi_resume.pdf"
+      title="PDF Resume"> <span class="fa-stack fa-lg"> <i class="fa fa-circle
+      fa-stack-2x"></i> <i class="fa fa-file-pdf-o fa-stack-1x fa-inverse"></i>
+      </span> </a>
+experiences:
+  - company: Harvey (Bit Complete)
+    position: Senior Software Engineer
+    startDate: 2026-11-12T00:00:00.000Z
+    endDate: null
+    highlights: []
+    technologies: []
+  - company: Hypernatural (Bit Complete)
+    position: Senior Software Engineer
+    startDate: 2025-03-03T00:00:00.000Z
+    endDate: 2026-09-18T00:00:00.000Z
+    summary: Contracted by Bit Complete to Hypernatural; built AI video creation, personalized onboarding, and monetization features across React, TypeScript, Python, and Django
+    highlights:
+      - Built personalized onboarding and used image-model evaluations to introduce a faster model at half the cost, with quality that drove its adoption across the product
+      - Launched an OAuth-enabled MCP server for AI video creation and editing; within three weeks, MCP signups converted at 2.7x the non-MCP rate and generated 20% of new-user MRR
+      - Owned Stripe payments end to end, from team subscriptions, trials, and credit top-ups to plan changes, and tripled international revenue with dynamic regional pricing
+      - Stood up PR preview environments and Claude Code Web integration that seeded agentic workflows across the team; merged PRs per contributor rose 32% and non-engineer PRs grew 8x in the following quarter
+      - Gave agents and non-engineers safe production-data access through a Metabase MCP over a PII-safe read-only follower, replacing guesses and risky queries against the primary
+      - Promoted to Senior Software Engineer in March 2026 after one year
+    technologies:
+      - Python
+      - Django
+      - React
+      - TypeScript
+      - PostgreSQL
+      - AWS
+      - Terraform
+      - Stripe
+      - MCP
+      - Playwright
+  - company: Dropbox
+    position: Software Engineer
+    startDate: 2022-08-15T00:00:00.000Z
+    endDate: 2024-11-15T00:00:00.000Z
+    highlights:
+      - Migrated 300+ engineers from Phabricator to GitHub while preserving review and compliance workflows
+      - Built a self-service rules engine that assigned reviewers, commented on code changes, and enforced configurable merge conditions
+      - Built a Go CLI and webhook services for managing pull requests and enforcing code-owner reviews across GitHub and CI
+    technologies:
+      - Go
+      - Python
+      - Bazel
+  - company: Motive (formerly KeepTruckin)
+    position: Software Engineer
+    startDate: 2020-11-15T00:00:00.000Z
+    endDate: 2022-08-15T00:00:00.000Z
+    highlights:
+      - Cut CI/CD time 85%, from more than 40 minutes to 5, through caching and selective application deployments
+      - Unified AWS Lambda and Kubernetes deployments with a custom controller and Bazel rules integrated with Argo CD
+      - Cut IoT log volume 50%, saving thousands of dollars per month
+      - Designed a versioned, priority-aware IoT job pipeline across AWS IoT Core, Lambda, DynamoDB, Kafka, and Protobuf
+    technologies:
+      - Go
+      - Python
+      - Ruby on Rails
+      - Kubernetes
+      - AWS
+      - Bazel
+      - Kafka
+      - Protobuf
+  - company: Infoblox
+    position: Software Engineer
+    startDate: 2019-07-15T00:00:00.000Z
+    endDate: 2020-11-15T00:00:00.000Z
+    highlights:
+      - Cut developer time spent on health checks 75% by replacing a manual application with Prometheus and Kubernetes service discovery
+      - Led end-to-end distributed tracing for asynchronous multi-service workflows, improving observability and incident resolution
+      - Cut production Docker image size about 40% through multi-stage builds and dependency cleanup
+    technologies:
+      - Go
+      - PostgreSQL
+      - Docker
+      - Kubernetes
+      - AWS
+      - Prometheus
+      - OpenTracing
+  - company: Ravelin
+    position: Software Engineer
+    noDisplay: true
+    startDate: 2017-09-12T00:00:00.000Z
+    endDate: 2018-08-17T00:00:00.000Z
+    summary: Full-stack engineer building fraud-detection dashboards backed by Go microservices
+    highlights:
+      - Cut CircleCI build times 50% and introduced Cypress end-to-end tests for critical workflows
+      - Built interactive D3 fraud graphs and a React Chrome extension used daily by sales
+    technologies:
+      - Angular
+      - TypeScript
+      - Go
+      - React
+      - D3
+      - Cypress
+      - CircleCI
+education:
+  - institution: University of British Columbia
+    location:
+      city: Vancouver
+      regionCode: BC
+    studyType: Bachelor of Applied Science
+    area: Mechanical Engineering
+    startDate: 2013-09-07T00:00:00.000Z
+    endDate: 2019-05-01T00:00:00.000Z
+volunteer:
+  - organization: FTLO Volleyball
+    position: Lead Software Engineer
+    startDate: 2026-04-01T00:00:00.000Z
+    endDate: null
+    highlights:
+      - Transformed how FTLO Volleyball runs by building one self-serve portal for sign-ups, waivers and rosters
+      - "Launched online drop-ins: 32 nights, 95% of spots filled, 245 players in the first four months"
+contributions:
+  - name: NuShell
+    role: Contributor
+    source: "https://github.com/nushell/nushell/pulls?q=+is%3Apr+author%3Aarashout+"
+    summary: >-
+      Cross-platform shell that understands the structure of your data!
+    highlights:
+      - Implemented streaming file reads with encoding support, enabling files larger than memory to be processed
+      - Expanded math commands while refactoring their implementation and improving test coverage
+    technologies:
+      - Rust
+projects:
+  - name: Yappers
+    demo: "https://yappers.pages.dev"
+    summary: >-
+      Web app for making Slack-ready animated Yapper emoji from a headshot.
+    technologies:
+      - SolidJS
+      - TypeScript
+      - Vite
+      - Tailwind CSS
+      - Cloudflare Pages
+      - FAL
+  - name: JobBot
+    source: "https://github.com/arashout/JobBot"
+    summary: >-
+      The bot that landed me my job at Ravelin! It's automatically able to apply
+      to job listings using personalized cover letter based on  keywords from
+      the job description.
+    technologies:
+      - Python
+      - Selenium
+      - XPath
+      - NLP
+  - name: Improved UBC Transcript
+    source: "https://github.com/arashout/ImprovedUBCTranscript"
+    writeup: "http://arashout.site/posts/improved-ubc-transcript"
+    summary: >-
+      Bookmarklet that enhances and beautifies the unofficial UBC transcript, it
+      gets about 450 hits per month and is included as a sidebar resource on the
+      r/UBC subreddit!
+    technologies:
+      - Python
+      - Flask
+      - TypeScript
+      - MongoDB
+      - AWS Lambda
+  - name: Alphabet Match
+    noDisplay: true
+    demo: "https://arashout.github.io/alphabet-match/"
+    image: "https://raw.githubusercontent.com/arashout/alphabet-match/master/demo.gif"
+    source: "https://github.com/arashout/alphabet-match"
+    summary: >-
+      Memory matching game built to help adults learn English letters and  their
+      associated sounds. Made with love for my grandmother!
+    technologies:
+      - React
+      - TypeScript
+  - name: Sudoku Solver
+    noDisplay: true
+    demo: "https://sudoku-solve.azurewebsites.net"
+    source: "https://github.com/arashout/SudokuSolveCP"
+    summary: >-
+      A Sudoku Solver that uses the constraint propagation technique to
+      efficiently solve puzzles.
+    technologies:
+      - "C#"
+      - ASP.net
+      - React
+      - Azure
+  - name: RoboRooney
+    source: "https://github.com/arashout/RoboRooneyStarter"
+    summary: >-
+      Slack-bot to quickly scan all available openings at football pitches using
+      the MyLocalPitch API and help arrange soccer scrimmages through Slack
+    technologies:
+      - Go
+      - Slack
+      - Heroku

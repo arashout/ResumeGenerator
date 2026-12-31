@@ -4,6 +4,18 @@ using a YAML schema.
 Here's a preview ![preview of resume generated](preview_resume.png)
 ## Instructions
 
+### Resume versions
+
+- `resumes/resume.yaml`: current resume, preserved unchanged.
+- `resumes/resume_fullstack.yaml`: full stack variant, emphasizing Hypernatural product work, personalized onboarding, and image-model evaluations in place of the database decommissioning and CI speedup bullets.
+
+Generate either version with the existing template:
+
+```bash
+uv run python main.py resumes/resume.yaml -o arash_outadi_resume
+uv run python main.py resumes/resume_fullstack.yaml -o arash_outadi_resume_fullstack
+```
+
 ### Setup resume.yaml
 See the example [resume.platf.yaml](resumes/resume.platf.yaml) in the `resumes/`
 directory.

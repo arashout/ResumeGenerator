@@ -48,11 +48,17 @@ profiles:
       fa-stack-2x"></i> <i class="fa fa-file-pdf-o fa-stack-1x fa-inverse"></i>
       </span> </a>
 experiences:
-  - company: Hypernatural (BitComplete)
+  - company: Harvey (Bit Complete)
+    position: Senior Software Engineer
+    startDate: 2026-11-12T00:00:00.000Z
+    endDate: null
+    highlights: []
+    technologies: []
+  - company: Hypernatural (Bit Complete)
     position: Senior Software Engineer
     startDate: 2025-03-03T00:00:00.000Z
-    endDate: null
-    summary: Contracted by BitComplete to Hypernatural; Worked on AI product and owned much of web monetization, infrastructure, and developer-tooling
+    endDate: 2026-09-18T00:00:00.000Z
+    summary: Contracted by Bit Complete to Hypernatural; owned AI product, monetization, infrastructure, and developer-tooling work end to end
     highlights:
       - Launched an OAuth-enabled MCP server for AI video creation and editing; within three weeks, MCP signups converted at 2.7x the non-MCP rate and generated 20% of new-user MRR
       - Stood up PR preview environments and Claude Code Web integration that seeded agentic workflows across the team; merged PRs per contributor rose 32% and non-engineer PRs grew 8x in the following quarter
@@ -120,13 +126,16 @@ experiences:
       - OpenTracing
   - company: Ravelin
     position: Software Engineer
-    noDisplay: true
+    hideInPdf: true
     startDate: 2017-09-12T00:00:00.000Z
     endDate: 2018-08-17T00:00:00.000Z
     summary: Full-stack engineer building fraud-detection dashboards backed by Go microservices
     highlights:
-      - Cut CircleCI build times 50% and introduced Cypress end-to-end tests for critical workflows
-      - Built interactive D3 fraud graphs and a React Chrome extension used daily by sales
+      - Built features across the customer-facing fraud-detection dashboard, from the Angular and TypeScript frontend to the Go API endpoints behind it
+      - Built interactive D3 fraud graphs with closest-neighbour highlighting and filtering
+      - Built a React Chrome extension that the sales team used daily for prospecting
+      - Introduced Cypress end-to-end tests for critical workflows, and wrote unit and integration tests for the frontend and backend
+      - Cut CircleCI build times 50%
     technologies:
       - Angular
       - TypeScript
@@ -149,8 +158,28 @@ volunteer:
     position: Lead Software Engineer
     startDate: 2026-04-01T00:00:00.000Z
     endDate: null
+    url: "https://portal.ftlovolleyball.app"
+    summary: Volunteer engineer for the software behind FTLO's Boba League, clinics, and drop-ins in Vancouver
+    pdfHighlights:
+      - Transformed how FTLO Volleyball runs by building one self-serve portal for sign-ups, waivers and rosters
+      - "Launched online drop-ins: 32 nights, 95% of spots filled, 245 players in the first four months"
+    highlights:
+      - Transformed how FTLO Volleyball runs by building a self-serve portal for sign-ups, waivers and rosters, cutting the time admins spend verifying people
+      - "Launched online drop-ins: 32 nights, 95% of spots filled, 245 players in the first four months"
+      - Consolidated years of scattered spreadsheets, forms, payment emails and mailing lists into a single system of record
+      - Lead ongoing development and mentor other engineers
+    technologies:
+      - TypeScript
+      - React
+      - Cloudflare Workers
+      - D1
+      - Durable Objects
+      - Airtable
+      - Brevo
+      - Stripe
+      - Playwright
 contributions:
-  - name: NuShell
+  - name: Nushell
     role: Contributor
     source: "https://github.com/nushell/nushell/pulls?q=+is%3Apr+author%3Aarashout+"
     summary: >-
@@ -161,6 +190,18 @@ contributions:
     technologies:
       - Rust
 projects:
+  - name: Straight to Action
+    summary: >-
+      Volleyball video player that skips dead time and jumps straight to the
+      action. A video model separates play from no-play, and the player skips
+      between rallies.
+    technologies:
+      - Python
+      - PyTorch
+      - Modal
+      - Rust
+      - TypeScript
+      - Cloudflare Workers
   - name: Yappers
     demo: "https://yappers.pages.dev"
     summary: >-
@@ -173,6 +214,7 @@ projects:
       - Cloudflare Pages
       - FAL
   - name: JobBot
+    noDisplay: true
     source: "https://github.com/arashout/JobBot"
     summary: >-
       The bot that landed me my job at Ravelin! It's automatically able to apply
@@ -184,12 +226,11 @@ projects:
       - XPath
       - NLP
   - name: Improved UBC Transcript
-    source: "https://github.com/arashout/ImprovedUBCTranscript"
-    writeup: "http://arashout.site/posts/improved-ubc-transcript"
+    status: Decommissioned
+    source: "https://github.com/arashout/ubc-courses"
+    writeup: "https://arashout.site/posts/improved-ubc-transcript"
     summary: >-
-      Bookmarklet that enhances and beautifies the unofficial UBC transcript, it
-      gets about 450 hits per month and is included as a sidebar resource on the
-      r/UBC subreddit!
+      Bookmarklet that enhanced and beautified the unofficial UBC transcript.
     technologies:
       - Python
       - Flask
@@ -220,6 +261,7 @@ projects:
       - React
       - Azure
   - name: RoboRooney
+    noDisplay: true
     source: "https://github.com/arashout/RoboRooneyStarter"
     summary: >-
       Slack-bot to quickly scan all available openings at football pitches using

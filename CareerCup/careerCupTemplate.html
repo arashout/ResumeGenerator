@@ -131,7 +131,7 @@
         <hr>
         <table>
             {% for experience in experiences %}
-            {% if not experience.noDisplay %}
+            {% if not experience.noDisplay and not experience.hideInPdf %}
             <tbody class="experience">
             <tr>
                 <th class="left">{{experience.position}}</th>
@@ -147,12 +147,14 @@
                     {% if experience.summary is defined %}
                     <p>{{ experience.summary }}</p>
                     {% endif %}
+                    {% if experience.highlights %}
                     <ul>
                         {% for highlight in experience.highlights%}
                         <li>{{highlight}}</li>
                         {% endfor %}
                     </ul>
-                    {% if settings.includeExperienceTechnologies != false %}
+                    {% endif %}
+                    {% if experience.technologies and settings.includeExperienceTechnologies != false %}
                     <div class="tech"><i>{{experience.technologies|join(', ') }}</i></div>
                     {% endif %}
                 </td>
@@ -194,6 +196,14 @@
                 {% endif %}
             </tr>
         </table>
+        {% set highlights = role.pdfHighlights or role.highlights %}
+        {% if highlights %}
+        <ul>
+            {% for highlight in highlights %}
+            <li>{{highlight}}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
         {% endfor %}
     </div>
     {% endif %}
